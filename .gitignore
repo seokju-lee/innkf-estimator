@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/legged_state_estimator/build/
+
+# Weights, data and logs are not tracked
+/checkpoints/
+/runs/
+*.pt
+*.npz
