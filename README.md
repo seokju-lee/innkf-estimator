@@ -173,6 +173,13 @@ To use another robot, replace the URDF, `innkf/kinematics.py` and the InEKF sett
 }
 ```
 
+## Acknowledgements
+
+The filter builds on the contact-aided InEKF of Hartley et al.
+([IJRR 2020](https://doi.org/10.1177/0278364919894385)), and the contact network follows Lin et al.
+([CoRL 2021](https://proceedings.mlr.press/v164/lin22b.html)). We thank the authors for making their
+code available.
+
 ## License
 
 BSD 3-Clause, see [LICENSE](LICENSE). The InEKF is based on
